@@ -21,7 +21,7 @@ STUECKE = {
     3: ("shaping-invarianz-demo", "Stück 3: Shaping, das nichts ändert"),
     4: ("shaping-anfangswert-demo", "Stück 4: Shaping, das hilft (oder nicht)"),
     5: ("bonus-statt-ziel-demo", "Stück 5: Bonus statt Ziel"),
-    6: ("strafhoehe-demo", "Stück 6: Wie hoch muss die Strafe sein?"),
+    6: ("strafgewicht-demo", "Stück 6: Wie hoch muss die Strafe sein?"),
     7: ("strafe-oder-grenze-demo", "Stück 7: Strafe oder Grenze?"),
 }
 
